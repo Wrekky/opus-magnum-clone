@@ -1,0 +1,4 @@
+/build/*
+CMakePresets.json
+launch.json
+opus-magnum-clone.code-workspace
